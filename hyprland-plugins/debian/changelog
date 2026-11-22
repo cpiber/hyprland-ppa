@@ -1,3 +1,9 @@
+hyprland-plugins (0.57.0~1ppa1+git202611180033-2e03a09build1) noble; urgency=medium
+
+  *  Rebuild for unstable
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sun, 22 Nov 2026 18:40:02 +0100
+
 hyprland-plugins (0.57.0~1ppa1+git202611180033-2e03a09) noble; urgency=medium
 
   *  Update to main 2e03a09
