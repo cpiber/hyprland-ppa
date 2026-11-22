@@ -1,3 +1,48 @@
+hyprland-unstable (0.57.0~1ppa1+git202611221839-423da9690) noble; urgency=medium
+
+  * Update to main 423da9690
+  * 423da9690 systemd: decouple environment updates from session target
+    management
+  * 6d6e935c3 [gha] Nix: update inputs
+  * c00e93c1a protocols/data-device: send drop before notifying the
+    source
+  * 9927f2eb8 executor: respect HYPRLAND_NO_SD_VARS when updating the
+    env
+  * 489b11197 protocols: implement color-representation-v1
+  * 8905eff00 protocols: track color representation in surface state
+  * 736c0f84e render: pass yuv color hints on dmabuf import
+  * a2075c698 render: advertise yuv dmabuf formats
+  * d5f20db2d monitor: block direct scanout of yuv buffers
+  * 48b0d33bd render: import yuv dmabufs as external textures
+  * 3a8407d6a helpers/format: treat yuv formats without alpha as opaque
+  * 3384cff2d render/shaders: support external textures in the surface
+    shader
+  * 49b566a97 output/monitor: emit modeChanged after soft rule apply
+  * 360ca5e2d build: Ensure consistent shader inclusion order
+  * d497c666c xwayland: close child fd in hyprland parent
+  * 8487b4a30 ci/commit-title-check: improve user message
+  * 900c2a3ef render: release the GL shader compiler when idle
+  * 8e5d6c594 build: drop glslang dependency
+  * 6118019bc render: replace glslang with a minimal include resolver
+  * 54e0b4673 render: drop the redundant shader variant source cache
+  * 0b55e73e2 renderer: applyAutoHDR in the DS path too
+  * 8735d8776 render/hdr: avoid metadata modeset in DS ins/outs
+  * 62a56876b config: expose whole_monitor on supported border gradients
+  * 1ffe16f62 decorations: stop angle animations for monitor gradients
+  * a1c7c0b32 render: support monitor-relative border gradients
+  * 5177d94ed cm: use hdr metadata for tonemap peak
+  * 6a406b7ac render/shaders: improve acrylic lens rendering
+  * 275c4d6c1 hyprtester: cover fractional tiled subsurface edge
+    rendering
+  * 8535dcfdf render: account for fractional window geometry in
+    subsurface projection
+  * 4f1f1f621 layout: align negative gaps with rendered borders
+  * ef0bb8012 layout: apply device-pixel gaps consistently
+  * 003fb0f87 layout: add device-pixel gap geometry
+  * e980728e4 config: support fractional CSS gap values
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sun, 22 Nov 2026 18:39:32 +0100
+
 hyprland-unstable (0.57.0~1ppa1+git202611180033-4d9a4720d) noble; urgency=medium
 
   * Update to main 4d9a4720d

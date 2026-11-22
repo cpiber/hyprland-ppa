@@ -16,8 +16,6 @@ Build-Depends:
  xxd,
  libgl1-mesa-dev,
  libgbm-dev,
- glslang-dev,
- glslang-tools,
  libxkbcommon-dev,
  uuid-dev,
  libwayland-dev (>= 1.22),
