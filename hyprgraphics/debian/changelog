@@ -1,3 +1,16 @@
+hyprgraphics (0.7.0-1ppa1) noble; urgency=medium
+
+  * Update to release 0.7.0
+  * 7bc2973 VERSION: bump to 0.7.0
+  * 259e9a0 resource/gatherer: fix lost wakeups
+  * 8f88d03 resources/text: fix rendering hints from font family being
+    overwritten (#57)
+  * 3440042 nix: remove propagated pixman
+  * 4968c3c flake: update hyprutils
+  * f35b4e0 nix: fix propagated deps
+
+ -- Constantin Piber <cp.piber@gmail.com>  Wed, 25 Nov 2026 20:51:13 +0100
+
 hyprgraphics (0.6.0-1ppa3) noble; urgency=medium
 
   * Add dependencies
