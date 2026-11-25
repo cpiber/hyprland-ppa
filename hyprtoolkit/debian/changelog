@@ -1,3 +1,52 @@
+hyprtoolkit (0.7.0-1ppa1) noble; urgency=medium
+
+  * Update to release 0.7.0
+  * fd4804d VERSION: bump to 0.7.0
+  * 198bd72 element/textbox: add focused()
+  * a466d6d core/wayland: don't bind globals above the advertised
+    version
+  * 52d97af window: add a window-wide mouse button event
+  * 7b72baa input: add back and forward mouse buttons
+  * 89eeff2 element/text: only re-render when the box affects the
+    texture
+  * d1cc846 window: preserve fractional drawable bounds during layout
+    (#162)
+  * d9aad2e core/wayland: emulate the left mouse button from wl_touch
+    (#161)
+  * bf6c2e7 core: release client proxies before the display disconnects
+    (#160)
+  * cbdaf51 wayland: bind only the first wl_seat (#159)
+  * 6be32d4 system/icons: search a theme's dirs across all base dirs
+    (#157)
+  * 6f19f9c core/wayland: pass Home and End through as non-character
+    keys (#156)
+  * fa61bbc window: don't wrap a null swapchain buffer (#155)
+  * 08c813c core: fail the backend gracefully when there is no drm fd
+    (#154)
+  * 2d97719 nix: remove propagated pixman, update (yet) again
+  * e83c7a2 flake: update hyprlang
+  * 5d83ff0 flake: update rest
+  * 3efb0e2 flake: update hyprutils & hyprgraphics
+  * 2640bc7 nix: fix propagated deps
+  * 2252253 opengl: fix rounding artifacts (#153)
+  * 92646e1 window: keep repositions scheduled during a reposition pass
+    (#142)
+  * 5884544 window: keep repositions of elements without a parent (#143)
+  * 2907e0d core: only scale non-zero window sizes (#136)
+  * 2dcd48b tests: add simple layer test
+  * f595d9a platform: set default cursor before updating focus
+  * b3f2d0e element/combobox: simplify combobox layout so auto size
+    works
+  * b82b7a4 element/slider: make the label configurable
+  * a74e34b layout: use gap when shrinking elements
+  * da9a09c layout: report parent size to children correctly in
+    preferred size
+  * 365ada1 layout: limit child size to the parent size
+  * e25f443 layout: increment used space when an element must be shrunk
+    or grown
+
+ -- Constantin Piber <cp.piber@gmail.com>  Wed, 25 Nov 2026 20:52:22 +0100
+
 hyprtoolkit (0.6.0-1ppa4) noble; urgency=medium
 
   * Rebuild for dependencies

@@ -17,7 +17,7 @@ Index: source/CMakeLists.txt
  set(ALL_PKG_DEPS ${PUBLIC_PKG_DEPS} ${PRIVATE_PKG_DEPS})
 @@ -85,7 +84,7 @@ target_include_directories(
  set_target_properties(hyprtoolkit PROPERTIES VERSION ${HYPRTOOLKIT_VERSION}
-                                               SOVERSION 6)
+                                               SOVERSION 7)
  target_link_libraries(hyprtoolkit PUBLIC OpenGL::EGL OpenGL::OpenGL
 -                                         PkgConfig::deps)
 +                                         PkgConfig::deps iniparser)
