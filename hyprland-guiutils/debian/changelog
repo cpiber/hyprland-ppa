@@ -1,3 +1,9 @@
+hyprland-guiutils (0.2.2-1ppa3) noble; urgency=medium
+
+  * Rebuild for dependencies
+
+ -- Constantin Piber <cp.piber@gmail.com>  Wed, 25 Nov 2026 20:54:04 +0100
+
 hyprland-guiutils (0.2.2-1ppa2) noble; urgency=medium
 
   * Rebuild for dependencies
