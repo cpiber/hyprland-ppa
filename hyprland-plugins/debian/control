@@ -6,7 +6,7 @@ Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
  yq,
- hyprland-unstable (>= 0.57.0~1ppa1+git202611221839-423da9690~), hyprland-unstable (<< 0.57.0~1ppa1+git202611221839-423da96909),
+ hyprland-unstable (>= 0.57.0~1ppa1+git202611261800-e537b2fce~), hyprland-unstable (<< 0.57.0~1ppa1+git202611261800-e537b2fce9),
  hyprland-plugin-deps (>= 0-1ppa7),
  gcc-14,
  g++-14,
@@ -21,6 +21,6 @@ Multi-Arch: foreign
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- hyprland-unstable (>= 0.57.0~1ppa1+git202611221839-423da9690~), hyprland-unstable (<< 0.57.0~1ppa1+git202611221839-423da96909),
+ hyprland-unstable (>= 0.57.0~1ppa1+git202611261800-e537b2fce~), hyprland-unstable (<< 0.57.0~1ppa1+git202611261800-e537b2fce9),
 Description: Official plugins for Hyprland.
  Packaged for hyprland-unstable.
