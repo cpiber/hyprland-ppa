@@ -1,3 +1,72 @@
+hyprland-unstable (0.57.0~1ppa1+git202611261800-e537b2fce) noble; urgency=medium
+
+  * Update to main e537b2fce
+  * e537b2fce input: honor popup input regions and refocus the pointer
+    on unmap
+  * c58dd14e8 flake: bump inputs
+  * e822788a8 ci: commit title check only runs on MRs marked as `ready`
+  * 6dd1ddbea nix: nuke module
+  * 2e2a5a45c render: fix null deref
+  * e0922098e config: range-check rounding set via set_prop
+  * 14993b38d hyprtester: cover per-corner rounding overrides
+  * 814af9d57 config: support per-corner window rounding
+  * 00175e2f9 window: clamp effective rounding to window bounds
+  * 9faf58e57 window: carry corner radii through presentation
+  * fa624e2ea render/decoration: support per-corner shadow and glow
+    rounding
+  * 9a602d467 render/decoration: support per-corner border rounding
+  * a570e0879 render: support per-corner surface rounding
+  * 89c758560 helpers: add per-corner rounding geometry
+  * 60a66a14d macros: print the assertion reason to stderr
+  * d33783051 crashreporter: handle SIGBUS, SIGILL and SIGFPE
+  * 5fadbaaf0 crashreporter: re-raise the original signal after
+    reporting
+  * da4815687 crashreporter: show inlined frames in backtraces
+  * 0b499f1ca crashreporter: symbolize the call site of return addresses
+  * 19e1ff4b2 crashreporter: symbolize frames against their own object
+  * e1d63328c config: destroy the config manager before its dependencies
+    on exit
+  * df6ae1b4c crashreporter: don't report crashes of forked children
+  * c70f06dd6 crashreporter: flush the report after every section
+  * d0e67c935 helpers: make PKGCONF_PATHS constexpr
+  * 4379bcb8f crashreporter: truncate stale reports with the same name
+  * 33145a9b3 signalsafe: write execv errno as a number
+  * 188a061c1 signalsafe: fix writeNum dropping trailing zeros
+  * 488f96823 hyprctl/hw-protocols/hyprpaper: fix bad enum name
+  * df40c0bd2 state/monitor: keep auto placement order stable across
+    hotplugs
+  * 0238738e8 tests/state: add auto-center-left/up placement tests
+  * 21dfc348b crashreporter: add some new messages
+  * f9deb85d4 crashreporter: include assertion reason in reports
+  * e0636f9ee ipc/s2: fix missing include
+  * b5abd60cc renderer: tonemap the sdr mirror copy even when tonemap is
+    off
+  * 3773b9cfc renderer: tonemap hdr content into the unmodified sdr
+    mirror copy
+  * 1421d4f5b renderer: remove unused srcRefLuminance from tonemap
+  * 6bf117e9c renderer: map hdr reference white onto the target's when
+    tonemapping
+  * c822a459d image-copy-capture: don't capture this in cursor frame
+    callback
+  * f1e8867e0 image-copy-capture: don't deref expired cursor-session
+    sources
+  * bfa564915 session-lock: remove unused clientDenied
+  * 8c54d5265 session-lock: deny locks that can't become the active lock
+  * fe3a08795 monitor: ignore surfaceless fullscreen window in
+    getFSImageDescription
+  * 6e7871991 render: don't crash on a surfaceless held fullscreen
+    window
+  * b1543e40d screenshare: block direct scanout for any pending shared
+    frame
+  * 4a09f8d1f screenshare: stop managed sessions when their client
+    disconnects
+  * 90bc4b8fb config: remove redundant casts and simplify comparison
+    operands
+  * 7d2c79211 config: fix mistyped config value types
+  * 9ebf93c14 xwayland: space-pad the PID in the X11 lock file
+
+ -- Constantin Piber <cp.piber@gmail.com>  Thu, 26 Nov 2026 18:00:10 +0100
+
 hyprland-unstable (0.57.0~1ppa1+git202611221839-423da9690) noble; urgency=medium
 
   * Update to main 423da9690
