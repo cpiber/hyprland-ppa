@@ -1,3 +1,20 @@
+hyprland-unstable (0.57.0~1ppa1+git202611301800-ed339718c) noble; urgency=medium
+
+  * Update to main ed339718c
+  * ed339718c input: don't restore the app's cursor over decorations
+  * e4c55f289 pointer: submit hw cursor rendering before handing it to a
+    host
+  * f27119f9d desktop/window: trigger tearing from solitary subsurface
+    commits
+  * 29a527d04 chore: a lot of little fixes. mainly clang-tidy squiggles
+  * 823fbe4fd chore: explicit move (and copy) constructor for
+    `CGradientValueData`
+  * a36e32efb clang-tidy: stop strikethrough on designated-initializers
+  * 3e65cda7b lua: expose floating restore box as a window method
+  * 7e457c216 lua: expose floating restore geometry on window objects
+
+ -- Constantin Piber <cp.piber@gmail.com>  Mon, 30 Nov 2026 18:00:22 +0100
+
 hyprland-unstable (0.57.0~1ppa1+git202611261800-e537b2fce) noble; urgency=medium
 
   * Update to main e537b2fce
