@@ -1,3 +1,10 @@
+hyprland-plugins (0.57.0~1ppa1+git202611301800-022d759) noble; urgency=medium
+
+  *  Update to main 022d759
+  * 022d759 borders/bars: chase Hyprland (#723)
+
+ -- Constantin Piber <cp.piber@gmail.com>  Mon, 30 Nov 2026 18:00:43 +0100
+
 hyprland-plugins (0.57.0~1ppa1+git202611180033-2e03a09build2) noble; urgency=medium
 
   *  Rebuild for unstable
