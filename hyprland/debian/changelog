@@ -1,3 +1,59 @@
+hyprland-unstable (0.57.0~1ppa1+git202612031800-305c646f7) noble; urgency=medium
+
+  * Update to main 305c646f7
+  * 305c646f7 animations: fix animations in multi mon special workspace
+  * 44d99b38f render: remove exception on special workspace rendering
+  * 289e195da render/managers/layout: tails and nails
+  * 315cd8db3 renderer: record zoom damage in the damage ring
+  * e0be4473d renderer: read the cursor zoom after ticking animations
+  * 8af813b2d fix: import XDG_SESSION_TYPE into session env
+  * 8f53d4824 test: test scroll tape behaviour upon clicking on layer-
+    window overlap
+  * a64ed06dc focus: fix scroll tape move when clicked on layer above
+    window
+  * 02388d889 ci/translator: update model
+  * 0588e5b28 git: don't track .clangd
+  * 97f1d4216 pointer: ignore software cursors on other monitors
+  * 35fb24505 compositor: reuse the monitor's HDR description
+  * fe55ac9dd protocols/cm: raise inert errors on dead surfaces
+  * 3a015b7dc protocols/cm: require a complete parametric set
+  * 20ce70fd7 cm/icc: reject VCGTs with fewer than 2 entries
+  * b169fc525 cm/icc: close the XYZ profile
+  * bd9d4c59b shaders/cm: fix ICC shader variants with a mirror
+  * cfb4a78b7 shaders/surface: fix proportional blur with a mirror
+  * 8948bf219 renderer/blur: drop the asymmetric sdrbrightness division
+  * 273d7fb07 renderer: clamp HDR metadata to its 16-bit fields
+  * 6746e0386 renderer: send mastering primaries in HDR metadata
+  * de8d77d60 shaders/gradient: encode colors as sRGB
+  * 213d00713 monitor: honor keep_unmodified_copy = 0
+  * ba66e5071 monitor: name the primaries of the srgb cm preset
+  * 651938cba cm/icc: don't reject profiles with unsupported VCGTs
+  * 052e43b0d renderer: key converted colors by the monitor's SDR
+    settings
+  * 99775eeae protocols/cm: track the last sent preferred description
+  * 09a0fad89 renderer: leave HDR when support for it is disabled
+  * 7af47bc8a config: detect sdr_eotf changes in monitor rules
+  * 3adf95a3a monitor: reset the cm preset when an ICC is applied
+  * 6ca1ff784 monitor: propagate ICC image description changes
+  * f151460e8 monitor: refresh VCGT ramps on soft rule changes
+  * 88dda4d16 windowrules: reset the tonemap rule properly
+  * 705a5d89f renderer: anchor SDR white in copies of HDR outputs
+  * a827cc228 monitor: require BT.2020 primaries to scan out PQ
+  * cb708bf67 monitor: block direct scanout on HDR/SDR mismatch
+  * 33f1da9ef cm: don't scan out linear or HLG surfaces
+  * 3f636ed73 pointer: refresh the hw cursor when the output CM changes
+  * f0df015d2 pointer: use software cursors on HDR with CPU cursor
+    buffers
+  * ccc22cfb9 monitor: don't signal BT.2020 for the edid cm preset
+  * 046f01595 protocols/cm: reject image descriptions that aren't ready
+  * 8401d6425 renderer: don't auto-switch to HDR when an ICC is applied
+  * 4d67332f3 renderer: keep configured HDR for fullscreen SDR surfaces
+  * a6841fc76 cm/icc: index the 3D LUT in gamma space
+  * 2882672d4 shaders/tonemap: clip in BT.2020 instead of target
+    primaries
+
+ -- Constantin Piber <cp.piber@gmail.com>  Thu, 03 Dec 2026 18:00:10 +0100
+
 hyprland-unstable (0.57.0~1ppa1+git202611301800-ed339718c) noble; urgency=medium
 
   * Update to main ed339718c
