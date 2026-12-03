@@ -1,3 +1,9 @@
+hyprspace (0.50.0~1ppa1+git202611012109-8345bf6build7) noble; urgency=medium
+
+  *  Rebuild for unstable
+
+ -- Constantin Piber <cp.piber@gmail.com>  Thu, 03 Dec 2026 18:01:39 +0100
+
 hyprspace (0.50.0~1ppa1+git202611012109-8345bf6build6) noble; urgency=medium
 
   *  Rebuild for unstable
