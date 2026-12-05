@@ -17,11 +17,12 @@ Build-Depends:
  libhyprutils-dev,
  libjpeg-dev,
  libwebp-dev,
- libjxl-dev,
+ libjxl-dev (>= 0.9.0),
  libmagic-dev,
  libpng-dev,
  libheif-dev,
  librsvg2-dev,
+ libgif-dev,
 Standards-Version: 4.6.2
 Homepage: https://hypr.land
 Vcs-Browser: https://github.com/hyprwm/hyprgraphics
@@ -32,7 +33,7 @@ Section: libdevel
 Architecture: any
 Multi-Arch: same
 Depends:
- libhyprgraphics6 (= ${binary:Version}),
+ libhyprgraphics7 (= ${binary:Version}),
  ${misc:Depends},
  libcairo2-dev,
  libjpeg-dev,
@@ -42,13 +43,14 @@ Depends:
  libpng-dev,
  libheif-dev,
  librsvg2-dev,
+ libgif-dev,
  libhyprutils-dev,
 Description: Hyprgraphics is a small C++ library with graphics utilities
  Hyprgraphics is a small C++ library with graphics / resource related
  utilities used across the hypr* ecosystem.
  This package includes the build-headers for using hyprgraphics in your own project.
 
-Package: libhyprgraphics6
+Package: libhyprgraphics7
 Architecture: any
 Multi-Arch: same
 Depends:

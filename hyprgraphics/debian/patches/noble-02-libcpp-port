@@ -1,0 +1,13 @@
+Index: source/src/image/Image.cpp
+===================================================================
+--- source.orig/src/image/Image.cpp
++++ source/src/image/Image.cpp
+@@ -351,7 +351,7 @@ std::expected<std::vector<uint8_t>, std:
+     std::vector<uint8_t> result;
+ 
+     const auto           RESULT = (*ENCODER)(VIEW, options, [&result](std::span<const uint8_t> data) {
+-        result.append_range(data);
++        result.insert(result.end(), data.cbegin(), data.cend());
+         return true;
+     });
+ 

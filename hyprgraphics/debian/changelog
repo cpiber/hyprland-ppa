@@ -1,3 +1,25 @@
+hyprgraphics (0.8.0-1ppa1) noble; urgency=medium
+
+  * Update to release 0.8.0
+  * 6ef287d VERSION: bump to 0.8.0
+  * 86ef7a4 tests: add gif loading and animation tests
+  * 6f7c3ef resource: expose the loaded image in image resources
+  * 281d3f1 image: load gifs into CImage
+  * 1efb59f image: add gif decoder
+  * c01a8fe image: add gif format detection
+  * 59b202a build: add giflib dependency
+  * 0865e9a image: accept a stylesheet for svgs
+  * c449328 tests: add image encoding tests
+  * 762f36f image: add webp, jxl and avif encoding
+  * e753aa6 image: add save and encode with png, jpeg and bmp
+  * 72b3fc9 image: add raw pixel buffer support
+  * fe68e7c image: drop dangling mime data from loaded surfaces
+  * ca03c29 image: fix alpha handling in bmp and jxl loaders
+  * 3ff6ff8 helpers: add Memory.hpp
+  * 02f821f CI: add nix-update-inputs biweekly
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sat, 05 Dec 2026 17:22:27 +0100
+
 hyprgraphics (0.7.0-1ppa1) noble; urgency=medium
 
   * Update to release 0.7.0
