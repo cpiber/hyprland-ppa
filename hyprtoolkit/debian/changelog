@@ -1,3 +1,165 @@
+hyprtoolkit (0.8.0-1ppa1) noble; urgency=medium
+
+  * Update to release 0.8.0
+  * 954ad52 VERSION: bump to 0.8.0
+  * 0afc048 element/combobox: show the dropdown as an option list below
+    the box
+  * 5aa622d window: factor the context menu look out into an option list
+  * 0711932 window: allow anchoring popups to a box
+  * 40581f7 renderer/gl: don't abort when gbm fails to start
+  * 30c8492 window: don't start a resize while a popup is open
+  * dd57361 macros: use __VA_OPT__ in RASSERT
+  * 343577d core/wayland: include sys/types.h for dev_t
+  * 9cbe7eb element/image: drop the old texture on cache hits too
+  * ab02d4b element/image: check onLoaded again when its idle runs
+  * b0de79f element/checkbox: cap the checkbox rounding
+  * 985f952 element/progressbar: clip the pulse to the track
+  * 3a16657 element/image: recolor system icons to the palette
+  * 9f05867 tests: add an animated image test
+  * 35ae8ab element/image: add animated image support
+  * 8f208ce flake: update inputs
+  * 4072687 tests: add a drag and drop example
+  * 4534185 core: add filePathsFromUriList
+  * 8b76017 core: add drag and drop source support
+  * dbc5135 core: add drag and drop target support
+  * 9fd5206 window: factor out element hit testing
+  * 4383dd0 core: move data offers into CWaylandDataOffer
+  * 9c52a36 window/contextmenu: don't activate items of a dropped menu
+  * bc0402d core: allow copying any mime type to the clipboard
+  * fbcf0c6 tests: show a context menu in controls
+  * f6cc537 window: add a context menu
+  * d603fd1 window: add setTitle() API
+  * 0bbc832 renderer: clamp textures to their edges
+  * 760b1e6 element/image: add an onLoaded callback
+  * 009f8b9 CI/nix-update-inputs: fix order
+  * c4e40a6 window: add xdg-decoration support and prefer SSD
+  * f4ac229 CI: add nix-update-inputs biweekly
+  * a543b33 element/text: draw synchronous text right away
+  * 2ba2ec7 element/text: don't measure the alignment
+  * 16895cf element: add a canvas
+  * 6f245c8 renderer: add updatable textures
+  * f81e303 element/button: set the parent of the background
+  * b436c54 window: include CoreMacros
+  * 9783009 output: expose the logical box
+  * eec0506 tests: add a screenshot app
+  * 6cbde57 element/image: add a screencopy source
+  * d8bcf3b screencopy: add exportDMABUF and readPixels
+  * d778e3b core: add screencopy sessions
+  * a2b0372 renderer: import dmabufs as textures
+  * 7b5315d renderer: prune dead textures
+  * 649c607 element/scrollarea: reposition when the content changes
+  * 71249bb window: release the mouse button on leave
+  * 1af7fc5 core/wayland: don't commit unchanged text input state
+  * 81dceff window: don't schedule the same reposition twice
+  * 059fb5f element/scrollarea: don't schedule repositions during layout
+  * b3cd861 output: expose the size
+  * 45892ec sessionlock: expose whether the session is locked
+  * 3894f40 core: expose the clipboard
+  * 5dddd42 system: make openLink public
+  * 2ee00d8 core: add addRepeatingTimer
+  * 3edec52 core: add a simpler addTimer
+  * 2cd6974 tests: share the test backend
+  * 03a0a50 core/embedded: let the host set the modifiers
+  * 486e0a4 window/embedded: take full axis events
+  * 06d9baf element/scrollarea: add onScrolled
+  * 60fa5d8 element/scrollarea: add ensureVisible
+  * 01f3559 element/scrollarea: add getMaxScroll
+  * 8071dc3 core: add a paletteChanged event
+  * 46b073b element: add refreshColors
+  * 2d9a277 element/slider: add onReleased
+  * 6f100f9 element/slider: add value and setValue
+  * 7596ac3 window: add enums for the layer shell options
+  * 1dba6ef window: add setKeyFilter
+  * 631490e element: add setMouseButton2
+  * 5bbf2ce element: add setPointerShape
+  * ac68fa1 types: add more pointer shapes
+  * 2b2170e element/textbox: add setSelection and selectAll
+  * e3765f9 element/textbox: add onFocusChanged
+  * 55c9736 element/textbox: add onSubmit
+  * 1a3d5ec element/textbox: ignore key releases
+  * a001c1c layout: add justify() to rows and columns
+  * fdaa7b7 layout: add align() to rows and columns
+  * 2d98ddd element: add measure
+  * d9f2733 element: add setVisible
+  * 1d1bd56 element: add insertChild
+  * d1b13db element: add markup() to elements with labels
+  * 03ccb7b element/text: add markup()
+  * 33e98e6 core: add Markup::escape
+  * 4960d6a element: relayout when the margin or grow changes
+  * d3e7a38 output: report the actual refresh rate
+  * 63a9ec8 window: drop the keyboard focus of removed elements
+  * 45c4e7d core/wayland: forward keys that don't type text
+  * 45fbaed renderer/gl: don't touch weak pointers on the worker thread
+  * a9b1110 element/image: don't touch weak pointers on the worker
+    thread
+  * e6a0783 element/text: don't touch weak pointers on the worker thread
+  * 3acf5cb resource: add a thread-safe way to wait for a resource
+  * 61c7145 core/wayland: don't require the cursor shape manager
+  * 7b43f7b window/popup: grab with the last input serial
+  * 3fef312 core/wayland: set the selection with the last input serial
+  * abecfed core/wayland: store the enter serial before using it
+  * a2249d1 core: don't die on a closed clipboard pipe
+  * 46ba4a4 core/wayland: time out clipboard reads
+  * 65669b9 core/wayland: read our own selection directly
+  * 88271c2 core/wayland: don't type keys in the middle of a compose
+  * 194ddb8 element: reposition after clearChildren
+  * 533f9ad config: resolve relative sources against the config dir
+  * 414f0f7 resource/assetcache: only hand out finished entries
+  * 73431df element/image: don't cache embedded data by pointer
+  * 5bb3476 layout: don't underflow when squeezing a child
+  * 7cb16d8 layout: show squeezed children that failed earlier
+  * 7714c8a element/textbox: replace the selection with IME text
+  * f8ae73e element/textbox: only update the IM when focused
+  * d1ecd1f core/wayland: follow text input enter and leave
+  * ce8e5c4 core/wayland: send IME text to the keyboard window
+  * 96ba52e core/wayland: reset the pending IME state on done
+  * 541fcba core/wayland: commit the text input disable
+  * 33b557e core/wayland: accept null IME strings
+  * f6ca18b element/textbox: escape user text before markup parsing
+  * ec2491b element/text: convert pango's trailing count to bytes
+  * acfafb2 element/textbox: don't copy from password fields
+  * c41de28 element/textbox: insert a newline for Enter
+  * 5380030 element/textbox: don't type letters from shortcuts
+  * 1a304e6 element/textbox: delete the selection at the text edges
+  * 41a51cc core/wayland: don't close the drm fd the allocator owns
+  * ffbbf9d core/wayland: close the dmabuf format table fd
+  * 01d8352 core/wayland: close the keymap fd on every path
+  * 2bc76c8 core/wayland: free the old xkb objects on a new keymap
+  * 50482f4 core/wayland: ignore keys without a working keymap
+  * 7019266 window/embedded: drop the touch focus before emitting
+  * 942b1cc element/checkbox: survive being destroyed in onToggled
+  * 5fd51c5 element/combobox: survive being destroyed in onChanged
+  * afa5b6b window: don't iterate popups while closing them
+  * 61bc91b window: null check the sync timeline before using it
+  * 7c38c71 sessionlock: skip expired lock surfaces
+  * 4afaa80 core/wayland: don't overread long compose sequences
+  * f8d06e3 core/wayland: don't use a freed closure on clipboard cancel
+  * a557b79 window/layer: keep the window alive in the closed handler
+  * 5af0f7b element/image: keep embedded data alive while it decodes
+  * a1d87da element/textbox: check the window in text load callbacks
+  * b60dc55 window/popup: don't touch a parent that's being destroyed
+  * 46e0e11 element/image: add per-corner rounding
+  * 527b56a element/rectangle: add per-corner rounding
+  * 1f178d7 renderer: support per-corner rounding
+  * bbe1eff opengl: drop redundant outer radius from the border shader
+  * 336513c tests: implement currentModifiers in the embedded surface
+    backend
+  * 5d24126 element/checkbox: add an optional label
+  * 11cc95e element/scrollarea: apply the wheel boost here, not in the
+    platform
+  * 069cf70 core: forward wheel steps and axis source on scroll events
+  * 58c4dc0 core: expose the keyboard modifier state
+  * 8c4e984 core/wayland: scroll further per mouse wheel click
+  * e9442c8 element/scrollarea: keep content out of the scrollbar gutter
+  * 248d76f element: stop tooltips from capturing mouse input
+  * e98e473 window: track the tooltip target apart from the hover target
+  * d450689 window: release stale always-hover locks before new ones
+  * dd9e01c window: release the old hover before entering a new one
+  * bef07c6 core/wayland: keep keyboard target alive during dispatch
+  * 09aa852 core/wayland: keep pointer target alive during dispatch
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sun, 06 Dec 2026 23:29:44 +0100
+
 hyprtoolkit (0.7.0-1ppa3) noble; urgency=medium
 
   * Rebuild for dependencies

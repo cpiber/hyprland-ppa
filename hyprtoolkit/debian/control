@@ -23,7 +23,7 @@ Build-Depends:
  libcairo2-dev,
  libiniparser-dev,
  libabsl-dev,
- libhyprgraphics-dev (>= 0.3.0),
+ libhyprgraphics-dev (>= 0.8.0),
  libaquamarine-dev (>= 0.10.0),
 Standards-Version: 4.6.2
 Homepage: https://hypr.land
@@ -35,10 +35,10 @@ Section: libdevel
 Architecture: any
 Multi-Arch: same
 Depends:
- libhyprtoolkit7 (= ${binary:Version}),
+ libhyprtoolkit8 (= ${binary:Version}),
  ${misc:Depends},
  libaquamarine-dev (>= 0.10.0),
- libhyprgraphics-dev (>= 0.3.0),
+ libhyprgraphics-dev (>= 0.8.0),
  libhyprutils-dev (>= 0.14.2),
  libwayland-dev (>= 1.22),
  wayland-protocols (>= 1.45),
@@ -58,7 +58,7 @@ Description: Hyprtoolkit is a modern C++ toolkit for wayland GUI apps
  - Simple system theming
  This package includes the build-headers for using hyprutils in your own project.
 
-Package: libhyprtoolkit7
+Package: libhyprtoolkit8
 Architecture: any
 Multi-Arch: same
 Depends:
