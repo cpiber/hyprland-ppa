@@ -1,3 +1,9 @@
+hyprlock (0.9.7-1ppa3ubuntu1) noble; urgency=medium
+
+  * Fix build
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sun, 06 Dec 2026 10:57:18 +0100
+
 hyprlock (0.9.7-1ppa3) noble; urgency=medium
 
   * Rebuild for dependencies
