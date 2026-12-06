@@ -6,33 +6,34 @@ Index: source/hyprpm/src/core/PluginManager.cpp
 ===================================================================
 --- source.orig/hyprpm/src/core/PluginManager.cpp
 +++ source/hyprpm/src/core/PluginManager.cpp
-@@ -148,7 +148,9 @@ bool CPluginManager::addNewPluginRepo(co
+@@ -173,6 +173,8 @@ bool CPluginManager::addNewPluginRepo(co
          return false;
      }
  
--    if (!hasDeps()) {
 +    const bool bIsGlobal = url.find('/') == std::string::npos && std::filesystem::exists(std::string{DATAROOTDIR "/hyprpm/"} + url);
 +
-+    if (!bIsGlobal && !hasDeps()) {
-         std::println(
-             stderr, "\n{}",
-             failureString("Could not clone the plugin repository. Dependencies not satisfied. Hyprpm requires: cmake, cpio, hyprwayland-scanner, pkg-config, git, g++, gcc"));
-@@ -175,6 +177,14 @@ bool CPluginManager::addNewPluginRepo(co
+     if (DataState::pluginRepoExists(SPluginRepoIdentifier::fromUrl(url))) {
+         std::println(stderr, "\n{}", failureString("Could not clone the plugin repository. Repository already installed."));
+         return false;
+@@ -194,6 +196,17 @@ bool CPluginManager::addNewPluginRepo(co
          return false;
      }
  
-+    if (bIsGlobal)
++    if (bIsGlobal) {
 +        std::println("{}✔{} {} adding a new plugin repository {}from global files {}{}\n  {}"
 +                     "MAKE SURE{} that you trust the authors. {}DO NOT{} "
 +                     "install random plugins without verifying the code and author.\n  "
-+                     "These files are provided by PPAs in your system.\n  "
-+                     "Are you sure? [Y/n] ",
++                     "These files are provided by PPAs in your system.\n  ",
 +                     Colors::GREEN, Colors::RESET, Colors::RED, Colors::RESET, DATAROOTDIR "/hyprpm/", url, Colors::RED, Colors::RESET, Colors::RED, Colors::RESET);
-+    else
++        if (!m_bSystemHeaders)
++            std::println("Note: You are not using system headers. It is recommended "
++                         "to enable system headers for global plugins.\n  ");
++        std::println("Are you sure? [Y/n] ");
++    } else
      std::println("{}✔{} {} adding a new plugin repository {}from {}\n  {}"
                   "MAKE SURE{} that you trust the authors. {}DO NOT{} "
                   "install random plugins without verifying the code and author.\n  "
-@@ -189,6 +199,28 @@ bool CPluginManager::addNewPluginRepo(co
+@@ -208,6 +221,28 @@ bool CPluginManager::addNewPluginRepo(co
          return false;
      }
  
@@ -53,15 +54,15 @@ Index: source/hyprpm/src/core/PluginManager.cpp
 +                    Debug::die("addNewPluginRepo: failed to install so file");
 +            }
 +        }
-+        std::cout << successString("global repository added");
-+        std::cout << successString("you can now enable the plugin(s) with hyprpm enable");
++        std::cout << successString("global repository added\n");
++        std::cout << successString("you can now enable the plugin(s) with hyprpm enable\n");
 +        return true;
 +    }
 +
      CProgressBar progress;
      progress.m_iMaxSteps        = 5;
      progress.m_iSteps           = 0;
-@@ -722,6 +754,50 @@ bool CPluginManager::updatePlugins(bool
+@@ -816,6 +851,50 @@ bool CPluginManager::updatePlugins(bool
          progress.m_szCurrentMessage = std::format("Updating {}", repo.name);
          progress.print();
  
@@ -116,9 +117,9 @@ Index: source/hyprpm/CMakeLists.txt
 ===================================================================
 --- source.orig/hyprpm/CMakeLists.txt
 +++ source/hyprpm/CMakeLists.txt
-@@ -35,6 +35,8 @@ set_target_properties(hyprpm PROPERTIES
- 
- target_link_libraries(hyprpm PUBLIC PkgConfig::hyprpm_deps glaze::glaze)
+@@ -49,6 +49,8 @@ if(BUILD_TESTING)
+     gtest_discover_tests(hyprpm_gtests)
+ endif()
  
 +add_compile_definitions(DATAROOTDIR="${CMAKE_INSTALL_FULL_DATAROOTDIR}")
 +

@@ -1,3 +1,33 @@
+hyprland-unstable (0.57.0~1ppa1+git202612061025-a6a518a1a) noble; urgency=medium
+
+  * Update to main a6a518a1a
+  * a6a518a1a hyprpm: add optional --system-headers flag
+  * a0e7580c3 tests/screenshare/workspace: disable persistence for tests
+    that care
+  * 5cb1df7f3 screenshare/workspace: grab config value at share creation
+    time
+  * 88a9c6785 tests/screenshare/workspace: persist captured workspaces
+    when requested
+  * fc460981f screenshare/workspace: optionally persist screenshared
+    workspaces
+  * be93d31bd screenshare/workspace: add `misc:workspace_persist_shared`
+    config option
+  * 984b61c6f test: test client self-activate moves scrolling viewport
+  * 319838fa9 scroll: fix activate window causes viewport move upon
+    workspace switch
+  * b329a0b9d scrolling: clean up hard/soft input logic
+  * 19c959f11 workspace: refactor `changeWorkspace()`
+  * 87075f0eb config/lua: purge rule effects before unloading plugin
+    library
+  * 0520a3cb0 config/lua: change static layer/window effects to be
+    strongly typed too
+  * 33cd4563d config/lua: add typed values to plugin layer/window effect
+    API
+  * c67d43fcc flake: update
+  * 89f484fc1 CI: add nix-update-inputs biweekly
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sun, 06 Dec 2026 10:25:32 +0100
+
 hyprland-unstable (0.57.0~1ppa1+git202612031800-305c646f7) noble; urgency=medium
 
   * Update to main 305c646f7
