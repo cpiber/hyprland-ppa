@@ -1,3 +1,9 @@
+hyprlauncher (0.1.7-1ppa3) noble; urgency=medium
+
+  * Rebuild for dependencies
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sun, 06 Dec 2026 23:30:43 +0100
+
 hyprlauncher (0.1.7-1ppa2) noble; urgency=medium
 
   * Rebuild for dependencies
