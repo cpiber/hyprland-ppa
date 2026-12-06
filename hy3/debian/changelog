@@ -1,3 +1,9 @@
+hy3 (0.57.0~1ppa1+git202612031801-247af9bbuild1) noble; urgency=medium
+
+  *  Rebuild for unstable
+
+ -- Constantin Piber <cp.piber@gmail.com>  Sun, 06 Dec 2026 11:19:34 +0100
+
 hy3 (0.57.0~1ppa1+git202612031801-247af9b) noble; urgency=medium
 
   *  Update to master 247af9b
