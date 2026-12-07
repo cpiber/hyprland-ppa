@@ -1,3 +1,15 @@
+hyprland-unstable (0.57.0~1ppa1+git202612071800-624f37e76) noble; urgency=medium
+
+  * Update to main 624f37e76
+  * 624f37e76 ipc: prevent socket creation during config verification
+  * 06566cc08 monitor: mark tearing busy after a ds commit
+  * faf731233 output: don't tag modeset commits as torn
+  * 87a4d945e config: change default terminal command to use terminal
+    finder
+  * 598c8f80f config: add `xdg-terminal-exec` to emergency config
+
+ -- Constantin Piber <cp.piber@gmail.com>  Mon, 07 Dec 2026 18:00:16 +0100
+
 hyprland-unstable (0.57.0~1ppa1+git202612061025-a6a518a1a) noble; urgency=medium
 
   * Update to main a6a518a1a
