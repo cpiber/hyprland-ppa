@@ -1,3 +1,16 @@
+hyprutils (0.14.5-1ppa1) noble; urgency=medium
+
+  * Update to release 0.14.5
+  * 464a034 VERSION: bump to 0.14.5
+  * 26054af cli: treat everything after -- as positional
+  * 7576d2d cli: allow positional arguments
+  * 6a28e10 CI/nix-update-inputs: fix order
+  * cfad099 CI: add nix-update-inputs biweekly
+  * 1bcbf83 state: make KV commits durable
+  * 6c20321 AGENTS: init
+
+ -- Constantin Piber <cp.piber@gmail.com>  Mon, 07 Dec 2026 18:01:07 +0100
+
 hyprutils (0.14.4-1ppa1) noble; urgency=medium
 
   * Update to release 0.14.4
