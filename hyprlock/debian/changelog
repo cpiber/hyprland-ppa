@@ -1,3 +1,27 @@
+hyprlock (0.9.8-1ppa1) noble; urgency=medium
+
+  * Update to release 0.9.8
+  * 67fcb79 VERSION: bump to 0.9.8
+  * 74353e6 ci/vouch: add vouch
+  * 5a8cc09 defines: remove using namespace Hyprgraphcs
+  * 0d735d3 CI/nix-update-inputs: fix order
+  * 124b69c CI: add nix-update-inputs biweekly
+  * 385327b README: fix wiki link (#1108)
+  * ad15ab8 auth: don't abort pam conversation on fingerprint unlock
+    (#1106)
+  * c19f5bb renderer: ignore null texture in unload() and unload
+    labels/images by resourceID (#1105)
+  * 5e57c4b AGENTS: init
+  * c6d16db flake.lock: Update (#1101)
+  * d09ac07 renderer: add opt-in compositor fade for live lock
+    backgrounds (#1077)
+  * 73969a0 core: defer auth initialization until session lock is
+    acquired (#1091)
+  * 69dc06a renderer/background: don't transform received buffers
+    (#1094)
+
+ -- Constantin Piber <cp.piber@gmail.com>  Thu, 10 Dec 2026 20:23:18 +0100
+
 hyprlock (0.9.7-1ppa3ubuntu1) noble; urgency=medium
 
   * Fix build
